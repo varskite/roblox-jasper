@@ -194,7 +194,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Roblox · Updated 2026-12-16 · Shared under the MIT License*
+*Roblox · Updated 2026-12-17 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-16*
+*Last updated: 2026-12-17*
